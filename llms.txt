@@ -1,0 +1,32 @@
+# PupAPI
+
+> PupAPI 是一个统一 API 网关：一个账户、一套密钥，接入 100+ 主流 AI 模型，支持 OpenAI 与 Anthropic 兼容协议，并提供用量、日志、费用与充值管理。
+
+## 核心页面
+
+- [首页](https://pupapi.com/)：产品定位、模型覆盖、价格与快速开始
+- [模型列表](https://pupapi.com/models)：可调用模型、上下文长度、输入/输出价格
+- [按量付费](https://pupapi.com/pricing/pay-as-you-go)：PAYG 计费方式与充值
+- [订阅计划](https://pupapi.com/pricing/subscription)：Builder 计划与额度
+- [博客](https://pupapi.com/blog)：模型对比、接入教程、成本优化
+- [文档](https://pupapi.com/docs/)：API 参考与接入指南
+
+## API 入口
+
+- OpenAI 兼容：`https://pupapi.com/api/v1`
+  - `GET /models`
+  - `POST /chat/completions`
+- Anthropic 兼容：`https://pupapi.com`
+  - `POST /v1/messages`
+- 认证：`Authorization: Bearer <API_KEY>` 或 `x-api-key: <API_KEY>`
+
+## 快速开始
+
+1. 登录 [控制台](https://pupapi.com/platform/overview)。
+2. 在 [PAYG API](https://pupapi.com/platform/pay-as-you-go) 创建 API Key。
+3. 充值后调用上面的 API 入口；余额不足会返回 402。
+
+## 说明
+
+- 模型名称、价格与可用性以 [模型列表](https://pupapi.com/models) 为准。
+- 文档中的示例同时提供 OpenAI SDK 与 Anthropic SDK 写法。
